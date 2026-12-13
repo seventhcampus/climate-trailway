@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   check:
-    uses: elroyproject/elroy-core/.github/workflows/check-links.yml@main
+    uses: seventhcampus/seventhcampus-core/.github/workflows/check-links.yml@main
     with:
       site: climatetrailway.com
       sources: trail/data
