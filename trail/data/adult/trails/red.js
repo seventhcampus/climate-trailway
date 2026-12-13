@@ -1,5 +1,5 @@
 /* The Red Trail: Anchoring.
-   Color names, archetypes, and action words come from the Elroy Project core (colors.js);
+   Color names, archetypes, and action words come from the Seventh Campus core (colors.js);
    this file holds only the words that are written for this trail: its stops,
    plus its story and its "Try it now" for the Field Guide.
    Adult pack: grade 9 reading level or lower. */

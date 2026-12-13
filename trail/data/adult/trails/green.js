@@ -1,5 +1,5 @@
 /* The Green Trail: Connecting.
-   Color names, archetypes, and action words come from the Elroy Project core (colors.js);
+   Color names, archetypes, and action words come from the Seventh Campus core (colors.js);
    this file holds only the words written for this trail: its four markers,
    plus its story and its "Try it now" for the Field Guide.
    Adult pack: grade 9 reading level or lower. */
