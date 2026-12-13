@@ -3,7 +3,7 @@
    ==========================================================================
    Reads a content pack and draws the page. All words live in data/; all
    titles live in titles.js; colors, action words, and the owner come from
-   the Elroy Project core (../elroy-core.js). This file holds only
+   the Seventh Campus core (../seventhcampus-core.js). This file holds only
    behavior.
 
    Flow: the Trailhead (get your bearings, pick your trail) -> markers 1-4
@@ -13,7 +13,7 @@
    and the exhibits visited can be linked directly: #green-water,food.
    ========================================================================== */
 
-import { COLOR_KEYS, getColor, cssVar, colorValue, ownerLink, renderSiteFoot, OWNER, PROJECTS } from "../elroy-core.js";
+import { COLOR_KEYS, getColor, cssVar, colorValue, ownerLink, renderSiteFoot, OWNER, PROJECTS } from "../seventhcampus-core.js";
 import { TITLES, TRAIL_ORDER, EXHIBIT_ORDER, BACK_ORDER } from "./titles.js";
 import { renderStop, renderBlocks, fmt, icon, setLabels } from "./exhibits.js";
 import { addIcons } from "./icons.js";
@@ -100,7 +100,7 @@ const place = (key, cls, board) => `<li class="stop place ${cls}" id="${key}">
 
 /* ---------- Static parts: the header, footer, and Trailhead ---------- */
 
-/* The "from Elroy Project" tag and the footer tie the Trail to its
+/* The "from Seventh Campus" tag and the footer tie the Trail to its
    owner. The owner and the footer come from the core, so the Trail never
    types the owner's name itself.
    "Preview": while readers test the Trail, a tag beside the by-line links
