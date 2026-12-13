@@ -1,16 +1,16 @@
 /* ==========================================================================
-   ELROY PROJECT CARDS: builds the deck from the Trail's own data
+   SEVENTH CAMPUS CARDS: builds the deck from the Trail's own data
    ==========================================================================
    Nothing here is written twice. Each card reads from the same files the
    Trail does:
-     action cards  the Elroy Project core (color, archetype) and each
+     action cards  the Seventh Campus core (color, archetype) and each
                    trail's "Three typical actions" (word, phrase, example)
      topic cards   trail/data/adult/topics.js (name, icon, teaser, source)
      pair answers  each exhibit's "work" lines, one per trail and action
    So a change in the Trail reaches the cards on the next page load.
    ========================================================================== */
 
-import { COLOR_KEYS, getColor, OWNER, PROJECTS, renderSiteFoot } from "../elroy-core.js";
+import { COLOR_KEYS, getColor, OWNER, PROJECTS, renderSiteFoot } from "../seventhcampus-core.js";
 import { addIcons } from "../trail/icons.js";
 
 addIcons();
@@ -174,4 +174,4 @@ buildSheet();
 $("withBacks").addEventListener("change", buildSheet);
 $("printBtn").addEventListener("click", () => window.print());
 
-renderSiteFoot($("siteFoot"), "", { name: "Elroy Project Cards" });
+renderSiteFoot($("siteFoot"), "", { name: "Seventh Campus Cards" });

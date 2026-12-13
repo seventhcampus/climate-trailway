@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ELROY PROJECT CARDS: styles
+   SEVENTH CAMPUS CARDS: styles
    ==========================================================================
    The page's frame, header, footer, and green buttons come from
    the core's atlas.css. This file holds the cards and the page around them.
@@ -181,7 +181,7 @@ main section > p {
 .color-blue   { --suit: var(--blue-color);   --suit-text: var(--blue-text);   --suit-tint: var(--blue-tint-1); }
 .color-indigo { --suit: var(--indigo-color); --suit-text: var(--indigo-text); --suit-tint: var(--indigo-tint-1); }
 
-/* The text on each color's band: black or white, per the Elroy Project core (colors.js). */
+/* The text on each color's band: black or white, per the Seventh Campus core (colors.js). */
 .action .label-black {
   color: var(--text-primary);
 }
