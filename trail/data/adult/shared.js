@@ -72,12 +72,12 @@ export default {
     ahead: "Pick an exhibit below to learn how climate change shows up in one part of life."
   },
 
-  /* The tag under the title and the footer. The owner (Elroy Project), its
+  /* The tag under the title and the footer. The owner (Seventh Campus), its
      legal links, the footer's words, and the Trail's own name come from
-     the Elroy Project core. In `by`, {owner} becomes a link to the
+     the Seventh Campus core. In `by`, {owner} becomes a link to the
      owner. */
   site: {
-    /* The small tag under the title, linking to Elroy Project. */
+    /* The small tag under the title, linking to Seventh Campus. */
     by: "from {owner}",
     /* While readers test it: a small tag beside that line, linking
        to the preview feedback section above the footer. */
@@ -202,7 +202,7 @@ export default {
     title: "Your Field Guide",
     /* The cover: the brand, the title, and the reader's trail. */
     brand: "Climate Trailway",
-    /* {owner} becomes the owner's name, from the Elroy Project core. */
+    /* {owner} becomes the owner's name, from the Seventh Campus core. */
     by: "from {owner}",
     trailLine: "{trail} Trail · {action}",
     safety: "Put your own safety first. In an emergency, follow official alerts and call 911.",
@@ -323,7 +323,7 @@ export default {
      and asks whether it worked. Preview feedback sits below the trail
      and asks how the trail itself could be better. */
   feedback: {
-    to: "trailmap@elroyproject.com",
+    to: "trailmap@seventhcampus.com",
     includes: "Your feedback email will include the name of your trail and the exhibits you visited, but not your personal notes.",
     copy: "Copy it",
     privacy: "The button should open your own email app. If it doesn't, copy your answers and email them to {to}.",
@@ -414,8 +414,8 @@ export default {
     title: "Come back to this spot anytime",
     text: "This link brings you back to your trail and the exhibits you've visited. Save it however you like.",
     /* Share opens the device's own share menu, where it has one. Email
-       opens the reader's own email app; nothing goes through Elroy
-       Project. */
+       opens the reader's own email app; nothing goes through Seventh
+       Campus. */
     share: "Share",
     email: "Email it to me",
     emailSubject: "My spot on the Climate Trailway",
