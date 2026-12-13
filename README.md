@@ -7,14 +7,14 @@ the climate too. Six colors, each with an archetype (like the Connector or
 the Navigator) and three words for how it helps, sit at the center of the
 trail.
 
-A project of **Elroy Project**. Live at **https://climatetrailway.com/trail/**.
+A project of **Seventh Campus**. Live at **https://climatetrailway.com/trail/**.
 
 * **Creator:** Heather Succio
 * **Status:** Public preview
 
 The colors, their words, the look, the owner, and the footer come from the
-**Elroy Project core** (the elroy-core repository, served at
-core.elroyproject.com/v1/). How every Elroy Project site writes and looks,
+**Seventh Campus core** (the seventhcampus-core repository, served at
+core.seventhcampus.com/v1/). How every Seventh Campus site writes and looks,
 including the plain-words and contrast rules, is in the core's
 **VOICE.md**. This README covers only what the Trailway adds.
 
@@ -40,7 +40,7 @@ notes included, and asks nothing new.
 
 ## The Cards
 
-**climatetrailway.com/cards/** holds the starter pack of the Elroy Project
+**climatetrailway.com/cards/** holds the starter pack of the Seventh Campus
 card deck. It's a working page, kept out of search results (`noindex`) and
 not linked from the Trail yet.
 
@@ -76,9 +76,9 @@ core and the Trail's own data, so the cards and the Trail always match:
 | `trail/data/adult/` | **All the Trail's words.** One file per trail and per exhibit, plus `shared.js`, `topics.js`, and `trailhead.js`. Adult pack: 9th-grade reading level or lower |
 | `trail/images/` | `share.jpg`, the picture shown when the site or this repository is shared; and the site icons |
 | `cards/` | The Cards page: `index.html`, `cards.js` (builds every card, the draw, and the print sheet), `cards.css` |
-| `elroy-core.js` | **The one place the code names the core's address** |
+| `seventhcampus-core.js` | **The one place the code names the core's address** |
 | `index.html` | Forwards climatetrailway.com to /trail/ |
-| `404.html`, `404.js` | "Page not found", with the shared footer. Also forwards the old legal-page addresses (/terms, /privacy, /accessibility) to elroyproject.com |
+| `404.html`, `404.js` | "Page not found", with the shared footer. Also forwards the old legal-page addresses (/terms, /privacy, /accessibility) to seventhcampus.com |
 | `CNAME`, `.nojekyll` | The site's address, and "serve every file as it is" |
 | `.github/workflows/check-links.yml`, `.lycheeignore` | The weekly link check (the core's shared one), and the sites this repository skips |
 
@@ -140,21 +140,21 @@ python3 -m http.server
 ```
 
 Then visit `http://localhost:8000/trail/`. The pages need an internet
-connection, since the core loads from core.elroyproject.com.
+connection, since the core loads from core.seventhcampus.com.
 
 ## History
 
 Until October 2026, this site (then climatecolor.com) also held a home
 page, the Climate Color Wheel, and the Climate Color Directory. The Wheel
 now has its own repository. In November 2026 the shared core moved out of
-this repository into elroy-core.
+this repository into seventhcampus-core.
 
 ---
 
 ## Organizations
 
 Looking to facilitate Climate Trailway workshops, run team assessment
-cohorts, or access enterprise L&D tools for your organization? Elroy
-Project offers workshops, facilitated team mapping, B2B toolkits, and
-organizational resources. Visit [elroyproject.com](https://elroyproject.com)
-or reach out to **climatecolor@elroyproject.com** to learn more.
+cohorts, or access enterprise L&D tools for your organization? Seventh
+Campus offers workshops, facilitated team mapping, B2B toolkits, and
+organizational resources. Visit [seventhcampus.com](https://seventhcampus.com)
+or reach out to **climatecolor@seventhcampus.com** to learn more.
