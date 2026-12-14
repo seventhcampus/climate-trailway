@@ -29,14 +29,11 @@
     --trail-tint: var(--green-tint-1);
     --trail-ink: var(--green-text);    /* the trail's text on its own tint */
     --trail-on: #fff;                  /* text on the trail's color */
-    --lodge: #0F7393;                  /* the Lodge: 4.5:1 or better on white */
-    --lodge-tint: #E1F1F7;
     --board: #4A3422;                  /* the Bulletin Board: wood brown */
     --board-tint: #F5EEE6;
     --note: #7A5C22;                   /* rest stop questions and notes */
     --note-tint: #F6EFE1;
     --rule: var(--border-color);
-    --display: 'ADLaM Display', 'Varela Round', sans-serif;
     --read: 44rem;                     /* longest line of reading text */
 }
 
@@ -84,16 +81,6 @@ textarea:focus-visible {
     outline-offset: 2px;
 }
 
-/* Words only screen readers get. */
-.vh {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
-    white-space: nowrap;
-}
-
 /* Jumps leave room for the progress bar at the top of the screen. */
 html {
     scroll-padding-top: 5rem;
@@ -105,16 +92,9 @@ html {
     scroll-margin-top: 1rem;
 }
 
-/* Its own site: the core's atlas.css hides the scroll bar; the Trail is long,
-   so it shows one. */
-html,
-body {
-    scrollbar-width: auto;
-}
-
+/* The Trail is long, so its scroll bar is a little wider and rounded. */
 html::-webkit-scrollbar,
 body::-webkit-scrollbar {
-    display: block;
     width: 12px;
 }
 
@@ -197,7 +177,7 @@ html.loading .site-foot {
     max-width: var(--read);
     padding: 0.8rem 1rem;
     border-radius: 8px;
-    background: #FFF2CC;
+    background: var(--yellow-tint-1);
     font-weight: 700;
 }
 
@@ -368,7 +348,7 @@ html.loading .site-foot {
 
 .place-title {
     margin: 0.15rem 0 4px;
-    font-family: var(--display);
+    font-family: var(--font-display);
     font-size: clamp(1.8rem, 6vw, 2.2rem);
     font-weight: 400;
     line-height: 1.05;
@@ -397,7 +377,7 @@ html.loading .site-foot {
    what it introduces: 16px. */
 .board-h {
     margin: 0.9rem 0 4px;
-    font-family: var(--display);
+    font-family: var(--font-display);
     font-weight: 500;
     font-size: 1.5rem;
     line-height: 1.2;
@@ -572,7 +552,7 @@ summary::-webkit-details-marker {
 
 summary h3 {
     margin: 0;
-    font-family: var(--display);
+    font-family: var(--font-display);
     font-weight: 500;
     font-size: 1.3rem;
     line-height: 1.25;
@@ -761,21 +741,21 @@ details:not([open]) .close-label {
 .park-map .map-tall { display: none; }
 
 .map-name {
-    font: 700 14px 'Varela Round', sans-serif;
+    font: 700 14px var(--font-body);
     fill: var(--text-primary);
     stroke: #F3F8EE;
     stroke-width: 4px;
     paint-order: stroke;
 }
 
-.map-sub { font: 700 11.5px 'Varela Round', sans-serif; fill: var(--park); stroke: #F3F8EE; stroke-width: 4px; paint-order: stroke; }
-.map-badge { font: 700 13px 'Varela Round', sans-serif; fill: var(--lodge); }
+.map-sub { font: 700 11.5px var(--font-body); fill: var(--park); stroke: #F3F8EE; stroke-width: 4px; paint-order: stroke; }
+.map-badge { font: 700 13px var(--font-body); fill: var(--lodge); }
 /* The Visitor Center's yard: a light clearing where the loop begins and ends. */
 .map-yard { fill: #EAE3D2; stroke: #D3C7A9; stroke-width: 1.5px; }
-.map-num { font: 700 14px 'Varela Round', sans-serif; }
-.map-n { font: 700 13px 'Varela Round', sans-serif; fill: var(--text-secondary); }
+.map-num { font: 700 14px var(--font-body); }
+.map-n { font: 700 13px var(--font-body); fill: var(--text-secondary); }
 .map-lake { fill: #CFE7F0; stroke: #8FC1D4; stroke-width: 1.5px; }
-.map-lake-name { font: italic 13px 'Varela Round', sans-serif; fill: #3D6F82; }
+.map-lake-name { font: italic 13px var(--font-body); fill: #3D6F82; }
 .map-north { fill: #fff; stroke: var(--text-secondary); stroke-width: 1.5px; }
 
 /* The map's key: the Visitor Center, the Trailhead, the trail stops, and
@@ -1027,7 +1007,7 @@ details:not([open]) .close-label {
 }
 
 .finder-result {
-    font-family: var(--display);
+    font-family: var(--font-display);
     font-size: 1.2rem;
     font-weight: 500;
 }
@@ -1250,7 +1230,7 @@ details:not([open]) .close-label {
 }
 
 .room-title {
-    font-family: var(--display);
+    font-family: var(--font-display);
     font-size: clamp(1.7rem, 6vw, 2.1rem);
     line-height: 1.1;
 }
@@ -1731,7 +1711,7 @@ details:not([open]) .close-label {
     display: flex;
     align-items: center;
     gap: 0.6rem;
-    font-family: var(--display);
+    font-family: var(--font-display);
     font-size: 1.5rem;
     line-height: 1.2;
     color: var(--trail-text);
@@ -2024,7 +2004,7 @@ ul.plain li {
 
 .quote blockquote {
     margin: 0 0 0.3rem;
-    font-family: var(--display);
+    font-family: var(--font-display);
     font-size: 1.2rem;
     line-height: 1.35;
 }
@@ -2705,7 +2685,7 @@ ul.plain li {
 
 .end-name {
     margin: 0;
-    font-family: var(--display);
+    font-family: var(--font-display);
     font-size: 1.4rem;
     color: var(--park);
 }
@@ -2797,4 +2777,4 @@ ul.plain li {
 .map-contour { fill: none; stroke: #DCE3D3; stroke-width: 1px; }
 .map-road { fill: none; stroke: #C9CCC4; stroke-width: 5px; }
 .map-parking { fill: #334155; }
-.map-p { font: 700 14px 'Varela Round', sans-serif; fill: #fff; }
+.map-p { font: 700 14px var(--font-body); fill: #fff; }
